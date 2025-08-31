@@ -1,5 +1,3 @@
-created by Aini Nurpadilah
-
 # Data-Scientist-IDX-Partners-Virtual-Internship-Rakamin
 End to End Solution (Task 5) untuk Data Scientist IDX Partners Virtual Internship Rakamin Academy
 
@@ -28,3 +26,5 @@ Sebagai tugas akhir dari masa kontrakmu sebagai intern Data Scientist di ID/X Pa
 ## Sumber Daya yang Dapat Kamu Gunakan
 1. <a href="https://rakamin-lms.s3.ap-southeast-1.amazonaws.com/vix-assets/idx-partners/loan_data_2007_2014.csv">Loan Dataset</a>
 2. <a href="https://docs.google.com/spreadsheets/d/1iT1JNOBwU4l616_rnJpo0iny7blZvNBs/edit?usp=sharing&ouid=106453318899954059421&rtpof=true&sd=true">Data Dictionary</a>
+
+created by Aini Nurpadilah
